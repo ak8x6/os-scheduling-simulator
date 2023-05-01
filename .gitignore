@@ -1,0 +1,10 @@
+# IDE project files
+.idea/
+.vscode/
+
+# Build outputs
+cmake-build-debug/
+*.exe
+*.o
+*.out
+*.obj
